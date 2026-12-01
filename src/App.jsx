@@ -1,3 +1,4 @@
+import Header from "./components/Header";
 const resources = [
   { id: 1, title: "MDN JavaScript Guide", url: "https://developer.mozilla.org", tag: "learning" },
   { id: 2, title: "Coolors", url: "https://coolors.co", tag: "design" },
@@ -10,8 +11,7 @@ function App() {
 
   return (
     <main>
-      <h1>Arkhe</h1>
-      <p>The very source of everything</p>
+      <Header title="Arkhe" subtitle="The very source of everything" />
 
       <h2>All resources ({resources.length})</h2>
       <ul>
