@@ -1,4 +1,6 @@
 import Header from "./components/Header";
+import ResourceCard from "./components/ResourceCard";
+import "./App.css";
 const resources = [
   { id: 1, title: "MDN JavaScript Guide", url: "https://developer.mozilla.org", tag: "learning" },
   { id: 2, title: "Coolors", url: "https://coolors.co", tag: "design" },
@@ -14,20 +16,18 @@ function App() {
       <Header title="Arkhe" subtitle="The very source of everything" />
 
       <h2>All resources ({resources.length})</h2>
-      <ul>
-        {resources.map((r) => (
-          <li key={r.id}>
-            <a href={r.url} target="_blank" rel="noreferrer">{r.title}</a> · {r.tag}
-          </li>
-        ))}
-      </ul>
+      <div className="card-list">
+  {resources.map((r) => (
+    <ResourceCard key={r.id} resource={r} />
+  ))}
+</div>
 
       <h2>Design only</h2>
-      <ul>
-        {designResources.map((r) => (
-          <li key={r.id}>{r.title}</li>
-        ))}
-      </ul>
+      <div className="card-list">
+  {designResources.map((r) => (
+    <ResourceCard key={r.id} resource={r} />
+  ))}
+</div>
     </main>
   );
 }

@@ -182,3 +182,30 @@
     border-right-color: var(--border);
   }
 }
+.card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.resource-card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 12px 16px;
+  text-align: left;
+}
+
+.resource-card h3 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+}
+
+.tag {
+  font-size: 0.8rem;
+  background: #eee;
+  color: #333;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
